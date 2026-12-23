@@ -1,0 +1,69 @@
+
+<link rel="stylesheet" href="style.css"><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact TechNova for web development, AI and software solutions.">
+    <title>Contact Us | TechNova</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Tech<span>Nova.</span></h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-btn">Get Started</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>Get In Touch</h1>
+    <p>We would love to hear from you.</p>
+</section>
+
+<section class="contact-section">
+
+    <div class="contact-info">
+        <h2>Let's Talk About Your Project</h2>
+        <p>Have a question or an idea? Send us a message.</p>
+
+        <p>📧 Email: info@technova.com</p>
+        <p>📞 Phone: +91 9876543210</p>
+        <p>📍 Location: India</p>
+    </div>
+
+    <form id="contactForm">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <input type="tel" id="phone" placeholder="Your Phone Number"
+        pattern="[0-9]{10}" maxlength="10" required>
+
+        <textarea id="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="primary-btn">Send Message</button>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+</section>
+
+<footer>
+    <h2>Tech<span>Nova.</span></h2>
+    <p>Innovating Today, Building Tomorrow.</p>
+    <p>© 2026 TechNova. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
